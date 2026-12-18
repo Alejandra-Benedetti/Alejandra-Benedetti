@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="48" viewBox="0 0 200 48">
+<style>.f{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}</style>
+<rect x="1" y="1" width="198" height="46" rx="23" fill="#0b1020" stroke="#5eead4" stroke-opacity=".6"/>
+<g transform="translate(20 12)" fill="#5eead4"><path d="M12 0a8 8 0 0 0-8 8c0 6 8 16 8 16s8-10 8-16a8 8 0 0 0-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" transform="translate(-2 0)"/></g>
+<text class="f" x="54" y="30" font-size="15" font-weight="600" fill="#e2e8f0">Bogotá, Colombia</text></svg>
