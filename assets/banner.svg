@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b16"/><stop offset=".55" stop-color="#0c1430"/><stop offset="1" stop-color="#0a2533"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1730"/><stop offset=".55" stop-color="#18234a"/><stop offset="1" stop-color="#123447"/></linearGradient>
 <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5eead4"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/>
 <animate attributeName="x1" values="0;-1;0" dur="8s" repeatCount="indefinite"/><animate attributeName="x2" values="1;2;1" dur="8s" repeatCount="indefinite"/></linearGradient>
 <linearGradient id="barg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#60a5fa" stop-opacity=".55"/><stop offset="1" stop-color="#60a5fa" stop-opacity=".05"/></linearGradient>
 <linearGradient id="areag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5eead4" stop-opacity=".28"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></linearGradient>
 <radialGradient id="glow1" cx=".8" cy=".3" r=".5"><stop offset="0" stop-color="#7c3aed" stop-opacity=".35"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
 <radialGradient id="glow2" cx=".15" cy=".9" r=".5"><stop offset="0" stop-color="#14b8a6" stop-opacity=".25"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".06"/></pattern>
 </defs>
 <style>
 .f{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}
@@ -46,7 +46,7 @@
 <text x="905" y="380">ŷ = β₀ + β₁x + ε</text>
 </g>
 <g class="f">
-<rect x="70" y="72" width="268" height="34" rx="17" fill="#0f172a" stroke="#1e293b"/>
+<rect x="70" y="72" width="268" height="34" rx="17" fill="#1b2542" stroke="#2b3757"/>
 <circle class="pulse" cx="92" cy="89" r="5" fill="#22c55e"/><circle cx="92" cy="89" r="5" fill="#22c55e"/>
 <text x="106" y="94" font-size="14" fill="#cbd5e1" letter-spacing=".3">Abierta a nuevas oportunidades</text>
 <text x="68" y="184" font-size="66" font-weight="800" fill="#f8fafc" letter-spacing="-1">Alejandra</text>
