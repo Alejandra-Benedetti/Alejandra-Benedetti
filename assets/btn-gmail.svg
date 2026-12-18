@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="48" viewBox="0 0 320 48">
+<style>.f{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}</style>
+<rect x="1" y="1" width="318" height="46" rx="23" fill="#0b1020" stroke="#f87171" stroke-opacity=".6"/>
+<g transform="translate(20 12)" fill="#f87171"><path d="M0 4.5A2.5 2.5 0 0 1 2.5 2h19A2.5 2.5 0 0 1 24 4.5v15a2.5 2.5 0 0 1-2.5 2.5h-19A2.5 2.5 0 0 1 0 19.5zM2.5 5v.4l9.5 7 9.5-7V5zm19 3.3-9.5 7-9.5-7V19.5h19z"/></g>
+<text class="f" x="54" y="30" font-size="15" font-weight="600" fill="#e2e8f0">alejandrabenedettic@gmail.com</text></svg>
