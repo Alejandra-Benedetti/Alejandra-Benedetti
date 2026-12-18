@@ -12,16 +12,9 @@
 
 ### Sobre mí
 
-```r
-alejandra <- list(
-  rol         = "Profesional en Estadística",
-  universidad = "Universidad Santo Tomás",
-  enfoque     = c("Proyecciones de ventas", "Modelos estadísticos", "Analítica de punto de venta"),
-  stack       = c("R", "Python", "SQL", "Power BI", "Streamlit", "Excel"),
-  aprendiendo = "SQL - CS50 Harvard",
-  estado      = "Abierta a nuevas oportunidades"
-)
-```
+<p align="center">
+  <img src="assets/about-card.svg" width="80%" alt="Sobre mí"/>
+</p>
 
 ### Stack
 
@@ -36,13 +29,6 @@ alejandra <- list(
   <a href="https://github.com/Alejandra-Benedetti/trax-pricing-dashboard"><img src="assets/card-pricing.svg" width="49%"/></a>
   <a href="https://github.com/Alejandra-Benedetti/PROYECTO_FINAL_TEORIA_RIESGO"><img src="assets/card-riesgo.svg" width="49%"/></a>
   <a href="https://github.com/Alejandra-Benedetti/DATA-STORYTELLING-POWER-BI"><img src="assets/card-storytelling.svg" width="49%"/></a>
-</p>
-
-### Actividad
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Alejandra-Benedetti&show_icons=true&hide_border=true&bg_color=0b1020&title_color=5eead4&icon_color=60a5fa&text_color=cbd5e1&ring_color=a78bfa&locale=es&custom_title=Estad%C3%ADsticas%20en%20GitHub" />
-  <img height="170" src="https://streak-stats.demolab.com?user=Alejandra-Benedetti&hide_border=true&background=0b1020&ring=a78bfa&fire=5eead4&currStreakNum=f1f5f9&sideNums=f1f5f9&currStreakLabel=5eead4&sideLabels=94a3b8&dates=64748b&stroke=1e293b&locale=es" />
 </p>
 
 <img src="assets/divider.svg" width="100%"/>
