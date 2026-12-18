@@ -13,7 +13,8 @@
 ### Sobre mí
 
 <p align="center">
-  <img src="assets/about-card.svg" width="80%" alt="Sobre mí"/>
+  <img src="assets/avatar.gif" width="33%" alt="Alejandra Benedetti"/>
+  <img src="assets/about-card.svg" width="63%" alt="Sobre mí"/>
 </p>
 
 ### Stack
