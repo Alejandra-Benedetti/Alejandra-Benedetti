@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="210" viewBox="0 0 560 210">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/>
+<animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="6s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="2" y="2" width="556" height="206" rx="18"/></clipPath></defs>
+<style>.f{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}.mono{font-family:'JetBrains Mono','Fira Code',Consolas,monospace}
+.sh{animation:sh 4s ease-in-out infinite}@keyframes sh{0%{transform:translateX(-600px)}60%,100%{transform:translateX(700px)}}</style>
+<rect x="1" y="1" width="558" height="208" rx="19" fill="url(#b)"/>
+<rect x="2.5" y="2.5" width="555" height="205" rx="17.5" fill="#0b1020"/>
+<g clip-path="url(#c)"><rect class="sh" x="0" y="0" width="220" height="210" fill="url(#s)" transform="skewX(-20)"/></g>
+<g class="f">
+<rect x="32" y="30" width="44" height="44" rx="12" fill="#60a5fa" fill-opacity=".15"/>
+<g transform="translate(42 40)" fill="none" stroke="#60a5fa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l9-9h8v8l-9 9z"/><circle cx="16" cy="7" r="1.6"/></g>
+<text x="92" y="50" font-size="21" font-weight="700" fill="#f1f5f9">Trax Pricing Dashboard</text>
+<text x="92" y="70" font-size="13" fill="#64748b" class="mono">github.com/Alejandra-Benedetti</text>
+<text x="32" y="110" font-size="15" fill="#cbd5e1">Tablero web para el seguimiento de precios</text>
+<text x="32" y="132" font-size="15" fill="#cbd5e1">en el punto de venta.</text>
+<rect x="32" y="150" width="102" height="28" rx="14" fill="#60a5fa" fill-opacity=".12" stroke="#60a5fa" stroke-opacity=".35"/><text x="45" y="169" font-size="13" fill="#60a5fa" class="mono">JavaScript</text><rect x="142.0" y="150" width="56" height="28" rx="14" fill="#60a5fa" fill-opacity=".12" stroke="#60a5fa" stroke-opacity=".35"/><text x="155.0" y="169" font-size="13" fill="#60a5fa" class="mono">HTML</text><rect x="206.4" y="150" width="94" height="28" rx="14" fill="#60a5fa" fill-opacity=".12" stroke="#60a5fa" stroke-opacity=".35"/><text x="219.4" y="169" font-size="13" fill="#60a5fa" class="mono">Dashboard</text>
+<text x="520" y="52" font-size="20" fill="#475569" text-anchor="end">↗</text>
+</g></svg>
