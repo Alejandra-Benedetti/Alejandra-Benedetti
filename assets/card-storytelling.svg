@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="210" viewBox="0 0 560 210">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f472b6"/>
+<animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="6s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="2" y="2" width="556" height="206" rx="18"/></clipPath></defs>
+<style>.f{font-family:'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif}.mono{font-family:'JetBrains Mono','Fira Code',Consolas,monospace}
+.sh{animation:sh 4s ease-in-out infinite}@keyframes sh{0%{transform:translateX(-600px)}60%,100%{transform:translateX(700px)}}</style>
+<rect x="1" y="1" width="558" height="208" rx="19" fill="url(#b)"/>
+<rect x="2.5" y="2.5" width="555" height="205" rx="17.5" fill="#0b1020"/>
+<g clip-path="url(#c)"><rect class="sh" x="0" y="0" width="220" height="210" fill="url(#s)" transform="skewX(-20)"/></g>
+<g class="f">
+<rect x="32" y="30" width="44" height="44" rx="12" fill="#fbbf24" fill-opacity=".15"/>
+<g transform="translate(42 40)" fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M5 20V12M10 20V6M15 20v-9M20 20V3"/></g>
+<text x="92" y="50" font-size="21" font-weight="700" fill="#f1f5f9">Data Storytelling</text>
+<text x="92" y="70" font-size="13" fill="#64748b" class="mono">github.com/Alejandra-Benedetti</text>
+<text x="32" y="110" font-size="15" fill="#cbd5e1">Contar historias con datos: tableros pensados</text>
+<text x="32" y="132" font-size="15" fill="#cbd5e1">para que la decisión salga sola.</text>
+
+<rect x="32" y="150" width="87" height="28" rx="14" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".35"/><text x="45" y="169" font-size="13" fill="#fbbf24" class="mono">Power BI</text><rect x="126.8" y="150" width="125" height="28" rx="14" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".35"/><text x="139.8" y="169" font-size="13" fill="#fbbf24" class="mono">Visualización</text><rect x="259.6" y="150" width="117" height="28" rx="14" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".35"/><text x="272.6" y="169" font-size="13" fill="#fbbf24" class="mono">Storytelling</text>
+<text x="520" y="52" font-size="20" fill="#475569" text-anchor="end">↗</text>
+</g></svg>
