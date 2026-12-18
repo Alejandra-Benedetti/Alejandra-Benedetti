@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:1f3b73,50:2a6f97,100:3fa7a3&height=220&section=header&text=Aleja%20Benedetti&fontSize=56&fontColor=ffffff&animation=twinkling&desc=Profesional%20en%20Estad%C3%ADstica&descSize=20&descAlignY=72" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f3b73,50:2a6f97,100:3fa7a3&height=230&section=header&text=Aleja%20Benedetti&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Profesional%20en%20Estad%C3%ADstica&descSize=20&descAlignY=58" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=3FA7A3&center=true&vCenter=true&width=650&lines=%F0%9F%93%88+Proyecciones+de+ventas;%F0%9F%A7%AE+Modelos+estad%C3%ADsticos;%F0%9F%91%81%EF%B8%8F+Visi%C3%B3n+por+computador+%2B+estad%C3%ADstica;%F0%9F%93%8A+Tableros+que+cuentan+historias;%F0%9F%9A%80+Abierta+a+nuevas+oportunidades" alt="Typing SVG" /></a>
 
